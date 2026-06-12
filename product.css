@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* =========================
+   PRODUCT DETAILS
+========================= */
+
+.product-page{
+    max-width:1200px;
+    margin:60px auto;
+    padding:40px;
+    background:white;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.product-left{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.product-left img{
+    width:100%;
+    max-width:450px;
+    height:500px;
+    object-fit:contain;
+}
+
+.product-right{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.product-right h1{
+    font-size:32px;
+    color:#111;
+    margin-bottom:20px;
+    line-height:1.4;
+}
+
+.product-price{
+    font-size:40px;
+    color:#e53935;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.product-description{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.product-buttons{
+    display:flex;
+    gap:15px;
+}
+
+
+button{
+    width:200px;
+    height:55px;
+
+    background:#111;
+    color:white;
+
+    border:none;
+    outline:none;
+
+    cursor:pointer;
+
+    font-size:16px;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+button:hover{
+    background:#e53935;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .product-page{
+        grid-template-columns:1fr;
+        padding:20px;
+        gap:30px;
+        margin:20px;
+    }
+
+    .product-left img{
+        height:300px;
+    }
+
+    .product-right h1{
+        font-size:24px;
+    }
+
+    .product-price{
+        font-size:30px;
+    }
+
+    .product-buttons{
+        flex-direction:column;
+    }
+
+    .cart-btn,
+    .buy-btn{
+        width:100%;
+    }
+
+}
